@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antravox Solutions Private Limited</title>
+<style>
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: linear-gradient(180deg, #e7f3ff, #ffffff);
+    color: #0f172a;
+    scroll-behavior: smooth;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 15px 40px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand img {
+    height: 80px;
+    border-radius: 8px;
+  }
+  .brand h1 {
+    font-size: 26px;
+    margin: 0;
+    color: #0b63d6;
+  }
+  nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #0b63d6;
+  }
+  nav a:hover {
+    text-decoration: underline;
+  }
+  .demo-btn {
+    background: linear-gradient(90deg, #0b63d6, #08a0c4);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+  section { margin-bottom: 80px; }
+  h2 { color: #0b63d6; }
+  .card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-top: 20px;
+    cursor: pointer;
+  }
+  .card-content {
+    display: none;
+    margin-top: 10px;
+    color: #333;
+  }
+  .icon {
+    width: 28px;
+    height: 28px;
+    vertical-align: middle;
+    margin-right: 8px;
+    color: #0b63d6;
+  }
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+  }
+  button {
+    background: linear-gradient(90deg, #0b63d6, #08a0c4);
+    border: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  button:hover { opacity: 0.9; }
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #f4f9ff;
+    border-top: 1px solid #e3eefc;
+    font-size: 14px;
+  }
+  #demoBox {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    max-width: 450px;
+    display: none;
+    z-index: 200;
+    text-align: center;
+  }
+  #demoClose {
+    float: right;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #999;
+  }
+  .rating span {
+    font-size: 24px;
+    cursor: pointer;
+    color: #ccc;
+  }
+  .rating span.active { color: gold; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="antravox.jpeg" alt="Antravox Logo">
+    <h1>Antravox Solutions Private Limited</h1>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#careers">Careers</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact Us</a>
+    <button class="demo-btn" id="demoBtn">→ Request Demo</button>
+  </nav>
+</header>
+
+<main>
+  <section id="home">
+    <h2>Welcome to Antravox Solutions</h2>
+    <p>We are a leading provider of enterprise-grade communication systems designed to connect businesses globally. Our core solutions include VOIP, SIP trunking, messaging, and e-commerce integrations.</p>
+
+    <div class="card">
+      <h3><svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M22 16.92V19a2 2 0 0 1-2.18 2A19.72 19.72 0 0 1 3 5.18 2 2 0 0 1 5 3h2.09A2 2 0 0 1 9 4.72a12.44 12.44 0 0 0 .69 2.11 2 2 0 0 1-.45 2.11l-1.27 1.27a16 16 0 0 0 6.84 6.84l1.27-1.27a2 2 0 0 1 2.11-.45 12.44 12.44 0 0 0 2.11.69A2 2 0 0 1 22 16.92z"/></svg>VOIP</h3>
+      <p>SIP trunking, DID provisioning, call routing, and monitoring. We offer global PSTN termination, carrier-grade capacity, and APIs for dynamic routing rules.</p>
+    </div>
+
+    <div class="card">
+      <h3><svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 10h-3L9 21l3-9H3L15 3l-3 7h9z"/></svg>Messaging</h3>
+      <p>Send SMS, transactional messages, and OTPs with delivery reports. Developer SDKs and sandbox environments available for quick integration.</p>
+    </div>
+
+    <div class="card">
+      <h3><svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>SIP</h3>
+      <p>Secure SIP endpoints, TLS/SRTP, flexible registration policies, and codec support. We provide NAT traversal and monitoring dashboards.</p>
+    </div>
+
+    <div class="card">
+      <h3><svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12L6 6z"/><path d="M6 6L4 3H1"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>E-Commerce</h3>
+      <p>Integrate communication tools for order notifications, customer support, and automated alerts to enhance your online business performance.</p>
+    </div>
+
+    <div class="card">
+      <h3><svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>Available Products</h3>
+      <p>Cloud IVR, VOIP Gateways, SIP Trunk APIs, and Messaging SDKs — complete communication management under one platform.</p>
+    </div>
+  </section>
+
+  <section id="careers">
+    <h2>Careers</h2>
+    <div class="card" id="devCard">
+      <h3>Software Developer</h3>
+      <div class="card-content">
+        <p>📧 Email: <a href="mailto:sales@antravoxsolutions.in">sales@antravoxsolutions.in</a></p>
+      </div>
+    </div>
+    <div class="card" id="marketingCard">
+      <h3>Marketing Executive</h3>
+      <div class="card-content">
+        <p>📧 Email: <a href="mailto:sales@antravoxsolutions.in">sales@antravoxsolutions.in</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <div style="display:flex;align-items:center;flex-wrap:wrap;gap:20px;">
+      <img src="antravox.jpeg" alt="Antravox Logo" style="height:100px;border-radius:10px;">
+      <div>
+        <p><strong>Antravox Solutions Private Limited</strong> is a trusted provider of next-generation communication infrastructure. We empower businesses across the globe with secure, high-performance VOIP, SIP trunking, and messaging solutions, helping companies grow smarter and stay connected.</p>
+        <p>📧 <strong>Email:</strong> <a href="mailto:sales@antravoxsolutions.in">sales@antravoxsolutions.in</a></p>
+      </div>
+    </div>
+
+    <div class="card"><h3>Our Mission</h3>
+      <p>To deliver reliable and innovative communication platforms that make global business connectivity easy, secure, and scalable.</p>
+    </div>
+
+    <div class="card"><h3>Our Vision</h3>
+      <p>To be a global leader in unified communication technology through continuous innovation, customer satisfaction, and trust.</p>
+    </div>
+
+    <div class="card"><h3>Our Core Values</h3>
+      <ul>
+        <li>🔹 Innovation in every product we build</li>
+        <li>🔹 Integrity and transparency with every partner</li>
+        <li>🔹 Commitment to reliability and uptime</li>
+        <li>🔹 Customer-first approach in all solutions</li>
+      </ul>
+    </div>
+
+    <div class="card"><h3>Why Choose Us?</h3>
+      <p>With years of telecom expertise, a skilled technical team, and 24/7 dedicated support, Antravox Solutions Private Limited is the preferred partner for enterprises seeking secure, scalable, and flexible communication systems.</p>
+      <p>💬 <a href="mailto:sales@antravoxsolutions.in"><strong>Request a Quote</strong></a></p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="card">
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name *" required>
+        <input type="email" id="email" placeholder="Your Email *" required>
+        <textarea id="message" rows="4" placeholder="Your Message *" required></textarea>
+        <label>Rate Our Service: *</label>
+        <div class="rating" id="rating">
+          <span data-value="1">★</span>
+          <span data-value="2">★</span>
+          <span data-value="3">★</span>
+          <span data-value="4">★</span>
+          <span data-value="5">★</span>
+        </div>
+        <button type="submit">Send Message</button>
+        <div id="contact-msg" style="margin-top:10px;font-weight:600;"></div>
+      </form>
+      <div id="submitted-data"></div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Antravox Solutions Private Limited</footer>
+
+<div id="demoBox">
+  <button id="demoClose">×</button>
+  <h3>Request a Demo</h3>
+  <p>Experience the power of <strong>Antravox Solutions Private Limited</strong> with a personalized live demo of our VOIP, SIP, and Messaging solutions. Our expert team will guide you through product capabilities, integrations, and deployment options.</p>
+  <p>📧 <strong>Email us at:</strong> <a href="mailto:sales@antravoxsolutions.in">sales@antravoxsolutions.in</a></p>
+</div>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Demo popup
+  const demoBox = document.getElementById("demoBox");
+  document.getElementById("demoBtn").onclick = () => demoBox.style.display = "block";
+  document.getElementById("demoClose").onclick = () => demoBox.style.display = "none";
+
+  // Careers expand
+  ["devCard","marketingCard"].forEach(id=>{
+    const el=document.getElementById(id);
+    el.onclick=()=> {
+      const content=el.querySelector(".card-content");
+      content.style.display = content.style.display==="block"?"none":"block";
+    };
+  });
+
+  // Contact form validation
+  const form=document.getElementById("contactForm");
+  const msg=document.getElementById("contact-msg");
+  const output=document.getElementById("submitted-data");
+  form.addEventListener("submit",e=>{
+    e.preventDefault();
+    const name=document.getElementById("name").value.trim();
+    const email=document.getElementById("email").value.trim();
+    const message=document.getElementById("message").value.trim();
+    const rating=document.querySelectorAll("#rating span.active").length;
+    if(!name||!email||!message||rating===0){
+      msg.style.color="red";
+      msg.textContent="⚠️ Please fill all mandatory fields and select a rating.";
+      return;
+    }
+    msg.style.color="green";
+    msg.textContent="✅ Message sent successfully!";
+    output.innerHTML=`<strong>Submitted Data:</strong><br>Name: ${name}<br>Email: ${email}<br>Message: ${message}<br>Rating: ${rating} stars`;
+    form.reset();
+    document.querySelectorAll("#rating span").forEach(s=>s.classList.remove("active"));
+    setTimeout(()=>msg.textContent="",4000);
+  });
+
+  // Rating click
+  document.querySelectorAll("#rating span").forEach(star=>{
+    star.addEventListener("click",()=>{
+      const val=Number(star.dataset.value);
+      document.querySelectorAll("#rating span").forEach(s=>{
+        s.classList.toggle("active",Number(s.dataset.value)<=val);
+      });
+    });
+  });
+</script>
+</body>
+</html>
